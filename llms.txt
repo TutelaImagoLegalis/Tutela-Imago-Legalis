@@ -20,3 +20,9 @@
 ## 4. Authorship & Cryptographic Verification
 - **Author Cryptographic Identifier (SHA-256):** `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1`
 - **Canonical Repository:** https://github.com
+
+
+## 5. Visual Anatomy & Symbolism (TIL Monogram)
+The graphic mark is a minimalist geometric monogram combining the initials **T-I-L** (*Tutela Imago Legalis*) into a clear visual prohibition of unauthorized recording:
+- **Smartphone Camera ("L" + dot of "i"):** The top-left corner bracket (**"L"**) together with the solid circle (**the dot of "i"**) represents the corner of a smartphone body viewed from the rear camera lens perspective.
+- **Prohibition / Blocking ("T" + "i"):** The intersecting lines of **"T"** and the stem of **"i"** form a geometric barrier that crosses out and blocks the camera lens, symbolizing the legal refusal of consent to record or disseminate one's image.
