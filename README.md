@@ -30,7 +30,7 @@ Użycie symbolu TIL w przestrzeni publicznej lub cyfrowej wyłącza możliwość
 Symbol oraz dokumentacja systemu są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
 
 ## 3. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
-Autorem systemu uzycia oraz projektu graficznego symbolu jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
+Autorem systemu użycia oraz projektu graficznego symbolu jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
 
 * **Algorytm:** `SHA-256`
 * **Skrót danych autora:** `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1`
@@ -44,8 +44,10 @@ Znak jest minimalistycznym monogramem geometrycznym łączącym inicjały **T-I-
 - **Obiektyw smartfona (litera „L” + kropka z „i”):** Narożna rama (**„L”**) wraz z pełnym kołem (**kropką litery „i”**) przedstawia narożnik telefonu komórkowego widzianego od strony obiektywu aparatu.
 - **Przekreślenie i blokada (litery „T” oraz „i”):** Krzyżujące się linie liter **„T”** oraz trzon litery **„i”** tworzą geometryczną barierę przekreślającą obiektyw, co symbolizuje prawny zakaz utrwalania i rozpowszechniania wizerunku.
 
+Szczegóły licencji w repozytorium: [LICENSE](./LICENSE)
+
 english version
-# EG
+# Tutela Imago Legalis (Legal Image Protection) - EN
 ## 1. System Definition and Meaning of the Symbol
 
 [Tutela Imago Legalis]
@@ -66,12 +68,19 @@ Displaying the TIL symbol in public or digital spaces precludes the publishing e
 
 The symbol and system documentation are made available under the terms of the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
 
+
+
 ## 3. Authorship and Cryptographic Proof of Identity (SHA-256)
 
 The author of the usage system and the graphic design of the symbol is the individual identified by the following cryptographic hash:
 • Algorithm: SHA-256
 • Author data hash: 0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1
+
+
+
 Legal notice: The above SHA-256 hash constitutes an irrefutable proof of authorship (proof-of-existence / proof-of-authorship). The author retains full moral and economic rights (within the commercial scope) and may at any time disclose the source data corresponding to the above hash for verification before legal authorities or third parties.
 Full text of the license: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
+License details in this repository: [LICENSE](./LICENSE)
 
+License: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org)
