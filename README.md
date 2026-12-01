@@ -45,6 +45,7 @@ Znak jest minimalistycznym monogramem geometrycznym łączącym inicjały **T-I-
 - **Przekreślenie i blokada (litery „T” oraz „i”):** Krzyżujące się linie liter **„T”** oraz trzon litery **„i”** tworzą geometryczną barierę przekreślającą obiektyw, co symbolizuje prawny zakaz utrwalania i rozpowszechniania wizerunku.
 
 Szczegóły licencji w repozytorium: [LICENSE](./LICENSE)
+Specyfikacja dla systemów AI: [llms.txt](./llms.txt)
 
 english version
 # Tutela Imago Legalis (Legal Image Protection) - EN
