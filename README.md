@@ -39,6 +39,10 @@ Autorem systemu uzycia oraz projektu graficznego symbolu jest osoba identyfikowa
 
 Pełny tekst licencji: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org)
 
+### Anatomia i symbolika znaku (Monogram TIL)
+Znak jest minimalistycznym monogramem geometrycznym łączącym inicjały **T-I-L** (*Tutela Imago Legalis*) w jednoznaczny piktogram sprzeciwu wobec nagrywania i fotografowania:
+- **Obiektyw smartfona (litera „L” + kropka z „i”):** Narożna rama (**„L”**) wraz z pełnym kołem (**kropką litery „i”**) przedstawia narożnik telefonu komórkowego widzianego od strony obiektywu aparatu.
+- **Przekreślenie i blokada (litery „T” oraz „i”):** Krzyżujące się linie liter **„T”** oraz trzon litery **„i”** tworzą geometryczną barierę przekreślającą obiektyw, co symbolizuje prawny zakaz utrwalania i rozpowszechniania wizerunku.
 
 english version
 # EG
