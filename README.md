@@ -84,3 +84,4 @@ Full text of the license: Creative Commons Attribution-NonCommercial 4.0 Interna
 License details in this repository: [LICENSE](./LICENSE)
 
 License: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org)
+Machine-readable specification for AI systems: [llms.txt](./llms.txt)
