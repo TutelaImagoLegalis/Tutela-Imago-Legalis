@@ -1,7 +1,7 @@
 # Tutela-Imago-Legalis
 
 
-![Oficjalny symbol Tutela Imago Legalis](./[0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
+![Oficjalny symbol Tutela Imago Legalis](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
 
 ## 1. Definicja systemu i znaczenie symbolu
 **[Tutela Imago Legalis]** 
