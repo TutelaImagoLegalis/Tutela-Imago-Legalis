@@ -13,6 +13,8 @@ Inicjatywa Tutela Imaginis Legalis (zwana dalej TIL) to autorski, dobrowolny sta
 
 Głównym celem jest edukowanie. Ochrona praw do własnego wizerunku jest gwarantowana  przez polskie i międzynarodowe przepisy prawa, w szczególności art. 23 i 24 Kodeksu cywilnego, art. 81 Ustawy o prawie autorskim i prawach pokrewnych oraz przepisy o ochronie danych osobowych (RODO).
 
+![Oficjalny symbol Tutela Imago Legalis](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
+
 Prezentowany powyżej znak jest oficjalnym,  symbolem projektu tutola imago legalis i ma stanowić jednoznaczne, publiczne oświadczenie woli o braku zgody na utrwalanie oraz rozpowszechnianie wizerunku osoby, która się nim posługuje. 
 
 Znak chroniony jest licencją (CC BY-NC 4.0) 
