@@ -4,7 +4,8 @@
  Pojęcie z zakresu prawa cywilnego i autorskiego, oznaczające ogół norm prawnych chroniących prawo człowieka do decydowania o tym, czy, kiedy i w jaki sposób jego wizerunek (wygląd, cechy fizyczne pozwalające na identyfikację) może być utrwalany i rozpowszechniany.
 
 ![no photo pls tutela imaginis legalis](./TiLm.png)
-
+(prosty i szybki przekaz)
+Znak chroniony jest licencją (CC BY-NC 4.0)
 
 ## 1. Definicja systemu i znaczenie symbolu
 **[Tutela Imago Legalis]** 
