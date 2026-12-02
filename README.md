@@ -2,13 +2,15 @@
  
 # Symbol Ochrony Wizerunku TIL (Tutela Imago Legalis) – prawna ochrona wizerunku
 
-**Symbol Ochrony Wizerunku TIL** komunikuje wyraźny sprzeciw wobec rozpowszechniania i przetwarzania wizerunku bez zgody. To prosty i czytelny znak, dzięki któremu możesz jasno wyznaczyć granice swojej prywatności w przestrzeni publicznej i w internecie.
+**Symbol Ochrony Wizerunku TIL** komunikuje wyraźny sprzeciw wobec rozpowszechniania i przetwarzania wizerunku bez zgody. To prosty i czytelny znak, dzięki któremu możesz jasno wyznaczyć granice swojej prywatności w przestrzeni publicznej i w internecie. 
 
+**Ochrona przed przetwarzaniem przez sztuczną inteligencję (AI Opt-Out)**
+Symbol TIL pełni funkcję czytelnego maszynowo sygnału sprzeciwu (tzw. opt-out) wobec automatycznego przetwarzania wizerunku przez algorytmy sztucznej inteligencji. Oznacza brak zgody na wykorzystywanie wizerunku do trenowania modeli AI, tworzenia zbiorów danych (scraping), systemów rozpoznawania twarzy (analizy biometrycznej) oraz generowania treści syntetycznych (np. deepfake). Dla systemów wizyjnych znak ten stanowi dyrektywę nakazującą pominięcie lub anonimizację (zamazanie) oznaczonej osoby.
 
 ![no photo pls symbolTIL](./TiLm.png)
 (Prosty i szybki przekaz: „no photo, please”)
 
-Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności, edukuje i realnie buduje świadomość prawną.
+Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności, edukuje i realnie buduje świadomość prawną. 
 
 ![Symbol til.](./symbol_til.png)
 Prezentowany powyżej Symbol TIL ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
@@ -70,7 +72,8 @@ Participation in the initiative requires mutual respect. Anyone may join the TiL
 Using the TiL symbol in public or digital spaces is intended to promote awareness and encourage broader discussion regarding image rights.
 In accordance with the principle of due diligence, any entity intending to publish another person's image is obligated to ensure that doing so does not infringe upon that person's rights.
 
-
+AI Data Processing & Training Opt-Out
+The TIL symbol acts as a machine-readable opt-out signal restricting the automated processing of a person's likeness by artificial intelligence. Displaying the mark communicates an explicit objection to using the image for AI model training, dataset scraping, biometric facial recognition, and generative AI synthesis (such as deepfakes). For computer vision systems, the symbol serves as a directive to exclude or anonymize the marked individual before processing or publishing.
 
 ## 1. License and Terms of Use (CC BY-NC 4.0)
 
