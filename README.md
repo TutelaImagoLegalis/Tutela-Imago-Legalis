@@ -13,16 +13,28 @@ Znak chroniony jest licencją (CC BY-NC 4.0)
 Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, realnie budując świadomość prawną.
 
 ![Oficjalny symbol TIL](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
-Prezentowany powyżej symbol TIL, ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
+Prezentowany powyżej symbol TIL ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
 Znak chroniony jest licencją (CC BY-NC 4.0) 
 
 
 ## 1. Licencja i zasady użytkowania (CC BY-NC 4.0)
 
-Pobierz wydrukuj używaj.
+**Pobierz, wydrukuj, używaj.**
+
+**Gdzie i jak używać symbolu TIL?**
+
+Symbol możesz umieścić wszędzie tam, gdzie chcesz jasno zakomunikować brak zgody na publikację swojego wizerunku:
+
+* **Na co dzień (przestrzeń publiczna):** jako przypinka do plecaka, torby, kurtki, naklejka na laptopa czy telefon.
+* **Podczas wydarzeń i spotkań:** na identyfikatorach konferencyjnych, opaskach (np. na eventach firmowych, festiwalach, protestach czy w szkołach).
+* **W internecie i mediach społecznościowych:** jako nakładka na zdjęcie profilowe, element baneru lub grafika w relacjach i postach.
+* **W komunikacji zawodowej:** w stopce wiadomości e-mail, w prezentacjach lub na slajdzie podczas spotkań online (np. Zoom, Teams).
+* **W przestrzeni lokalnej:** jako informacja przy wejściu na prywatne spotkanie, warsztaty lub do lokalu, w którym obowiązuje zakaz fotografowania gości.
+
 
 Symbole TIL są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
-Licencja pozwala zapobiec komercializacji.
+Licencja pozwala zapobiec komercializacji. 
+
 
 ## 2. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
 Autorem projektu graficznego symboli jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
