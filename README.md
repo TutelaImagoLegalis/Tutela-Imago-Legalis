@@ -16,6 +16,9 @@ Znak chroniony jest licencją (CC BY-NC 4.0)
 
 
 ## 1. Licencja i zasady użytkowania (CC BY-NC 4.0)
+
+Pobierz wydrukuj używaj.
+
 Symbole są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
 
 ## 2. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
