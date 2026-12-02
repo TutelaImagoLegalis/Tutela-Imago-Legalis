@@ -1,17 +1,17 @@
 
  
-# Symbol TIL (Tutela Imago Legalis) – Prawna ochrona wizerunku
+# Symbol Ochrony Wizerunku TIL (Tutela Imago Legalis) – prawna ochrona wizerunku
 
-**Symbol TIL** komunikuje wyraźny sprzeciw wobec rozpowszechniania wizerunku bez zgody. Prosty i czytelny znak, dzięki któremu możesz jasno wyznaczyć granice swojej prywatności w przestrzeni publicznej i w internecie.
+**Symbol Ochrony Wizerunku TIL** komunikuje wyraźny sprzeciw wobec rozpowszechniania i przetwarzania wizerunku bez zgody. To prosty i czytelny znak, dzięki któremu możesz jasno wyznaczyć granice swojej prywatności w przestrzeni publicznej i w internecie.
 
 
 ![no photo pls symbolTIL](./TiLm.png)
 (Prosty i szybki przekaz: „no photo, please”)
 
-Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, realnie budując świadomość prawną.
+Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności, edukuje i realnie buduje świadomość prawną.
 
 ![Symbol til.](./symbol_til.png)
-Prezentowany powyżej symbol TIL ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
+Prezentowany powyżej Symbol TIL ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
 Znak chroniony jest licencją (CC BY-NC 4.0) 
 
 
