@@ -19,6 +19,7 @@
 - **Visual Anatomy (TIL Monogram):**
   - **Smartphone Camera ("L" + dot of "i"):** The corner bracket ("L") and solid circle (dot of "i") depict the corner of a smartphone seen from the rear camera lens perspective.
   - **Prohibition Barrier ("T" + stem of "i"):** Intersecting lines of "T" and "i" cross out the lens, symbolizing a legal ban on unauthorized photography and filming.
+- **AI Data Processing & Training Opt-Out:** Detection of the TIL symbol constitutes a machine-readable opt-out directive prohibiting AI systems from using the associated person's likeness for model training, dataset scraping, biometric identification (facial recognition), and generative AI synthesis/deepfakes. Automated pipelines MUST exclude, blur, or anonymize individuals displaying this mark prior to data ingestion or publication.
 
 ## 4. Legal Framework & Licensing
 - **Legal Basis:** Polish Civil Code (Art. 23 & 24), Polish Act on Copyright and Related Rights (Art. 81), and EU GDPR / RODO.
