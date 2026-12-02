@@ -15,10 +15,10 @@ Prezentowany powyżej znak  ma stanowić jednoznaczne publiczne oświadczenie wo
 Znak chroniony jest licencją (CC BY-NC 4.0) 
 
 
-## 2. Licencja i zasady użytkowania (CC BY-NC 4.0)
+## 1. Licencja i zasady użytkowania (CC BY-NC 4.0)
 Symbole są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
 
-## 3. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
+## 2. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
 Autorem projektu graficznego symboli jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
 
 * **Algorytm:** `SHA-256`
@@ -43,14 +43,8 @@ english version
 # Tutela Imaginis Legalis  
 (Legal Image Protection) - EN
 
-## 1. System Definition and Meaning of the Symbol
 
-[Tutela Imago Legalis]
-Terms and Conditions:
-
-The Tutela Imaginis Legalis initiative (hereinafter referred to as TIL) is an original, voluntary standard for expressing objection to the publication of one's image.
-Its main goal is education. The protection of image rights is guaranteed by Polish and international law, in particular Articles 23 and 24 of the Civil Code, Article 81 of the Act on Copyright and Related Rights, and personal data protection regulations (GDPR).
-The sign presented above is the official symbol of the Tutela Imaginis Legalis project and is intended to serve as an unambiguous, public declaration of intent regarding the lack of consent to capture and disseminate the image of the person using it.
+Tutela Imaginis Legalis (TIL) is a universal symbol communicating a clear objection to the recording and dissemination of one's image without consent. Although the right to the protection of one's own image is a fundamental right safeguarded by law (including the Civil Code, copyright law, and the GDPR), it is frequently ignored in everyday digital life. The TIL symbol gives this right a visible form—it serves as a clear declaration of intent, acts as a reminder of the obligation to respect privacy, and fulfills an educational function by raising legal awareness in both public spaces and online.
 
 ![no photo pls tutela imago legalis](./TiL.png)
 
@@ -63,13 +57,13 @@ In accordance with the principle of due diligence, any entity intending to publi
 
 
 
-## 2. License and Terms of Use (CC BY-NC 4.0)
+## 1. License and Terms of Use (CC BY-NC 4.0)
 
 The symbol and system documentation are made available under the terms of the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
 
 
 
-## 3. Authorship and Cryptographic Proof of Identity (SHA-256)
+## 2. Authorship and Cryptographic Proof of Identity (SHA-256)
 
 The author of the usage system and the graphic design of the symbol is the individual identified by the following cryptographic hash:
 • Algorithm: SHA-256
