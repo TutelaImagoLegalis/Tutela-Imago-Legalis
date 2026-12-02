@@ -3,11 +3,13 @@
 # Prawna ochrona wizerunku. 
 
 Tutela Imaginis Legalis (TIL) to uniwersalny znak komunikujący wyraźny sprzeciw wobec utrwalania i rozpowszechniania wizerunku bez zgody.
-Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności często bywa ignorowane. Symbol TIL nadaje temu prawu widoczną formę – stanowi czytelne oświadczenie woli, przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, budując świadomość prawną w przestrzeni publicznej oraz w sieci.
+
 
 ![no photo pls tutela imaginis legalis](./TiLm.png)
 (prosty i szybki przekaz)
 Znak chroniony jest licencją (CC BY-NC 4.0)
+
+Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności często bywa ignorowane. Symbol TIL nadaje temu prawu widoczną formę – stanowi czytelne oświadczenie woli, przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, budując świadomość prawną w przestrzeni publicznej oraz w sieci.
 
 
 ![Oficjalny symbol Tutela Imago Legalis](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
