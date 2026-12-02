@@ -1,38 +1,25 @@
- Pomysł TIL  (łac. Tutela Imaginis Legalis) to przykład jak kreatywnie przypominać otoczeniu że mamy prawo do wizerunku, przekaz braku zgody symbolem. 
+
  
 # Prawna ochrona wizerunku. 
- Pojęcie z zakresu prawa cywilnego i autorskiego, oznaczające ogół norm prawnych chroniących prawo człowieka do decydowania o tym, czy, kiedy i w jaki sposób jego wizerunek (wygląd, cechy fizyczne pozwalające na identyfikację) może być utrwalany i rozpowszechniany.
+
+Tutela Imaginis Legalis (TIL) to uniwersalny znak komunikujący wyraźny sprzeciw wobec utrwalania i rozpowszechniania wizerunku bez zgody.
+Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności często bywa ignorowane. Symbol TIL nadaje temu prawu widoczną formę – stanowi czytelne oświadczenie woli, przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, budując świadomość prawną w przestrzeni publicznej oraz w sieci.
 
 ![no photo pls tutela imaginis legalis](./TiLm.png)
 (prosty i szybki przekaz)
 Znak chroniony jest licencją (CC BY-NC 4.0)
 
-## 1. Definicja systemu i znaczenie symbolu
-**[Tutela Imago Legalis]** 
-
-Inicjatywa Tutela Imaginis Legalis (zwana dalej TIL) to autorski, pomysł na sposób manifestacji sprzeciwu wobec publikowania wizerunku. 
-
-Głównym celem jest edukowanie. Ochrona praw do własnego wizerunku jest gwarantowana  przez polskie i międzynarodowe przepisy prawa, w szczególności art. 23 i 24 Kodeksu cywilnego, art. 81 Ustawy o prawie autorskim i prawach pokrewnych oraz przepisy o ochronie danych osobowych (RODO).
 
 ![Oficjalny symbol Tutela Imago Legalis](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
-
-Prezentowany powyżej znak jest oficjalnym,  symbolem projektu tutola imago legalis i ma stanowić jednoznaczne, publiczne oświadczenie woli o braku zgody na utrwalanie oraz rozpowszechnianie wizerunku osoby, która się nim posługuje. 
-
+Prezentowany powyżej znak  ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
 Znak chroniony jest licencją (CC BY-NC 4.0) 
-
-Korzystanie ze inicjatywy wymaga wzajemnego poszanowania. Każdy może przystąpić do inicjatywy TiL i korzystać z jej zasada. Dialog i edukacja jako profilaktyka prawna.
-Użycie symbolu TIL w przestrzeni publicznej lub cyfrowej ma promować wiedzę, skłaniać do popularyzacji tematu praw do wizerunku. 
-Zgodnie z zasadą należytej staranności, każdy podmiot zamierzający opublikować wizerunek innej osoby ma obowiązek upewnić się, że nie narusza jej praw.
-
-
-
 
 
 ## 2. Licencja i zasady użytkowania (CC BY-NC 4.0)
-Symbol oraz dokumentacja systemu są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
+Symbole są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
 
 ## 3. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
-Autorem systemu użycia oraz projektu graficznego symbolu jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
+Autorem projektu graficznego symboli jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
 
 * **Algorytm:** `SHA-256`
 * **Skrót danych autora:** `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1`
