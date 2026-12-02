@@ -4,8 +4,8 @@
 
 **Symbol Ochrony Wizerunku TIL** komunikuje wyraźny sprzeciw wobec rozpowszechniania i przetwarzania wizerunku bez zgody. To prosty i czytelny znak, dzięki któremu możesz jasno wyznaczyć granice swojej prywatności w przestrzeni publicznej i w internecie. 
 
-**Ochrona przed przetwarzaniem przez sztuczną inteligencję (AI Opt-Out)**
-Symbol TIL pełni funkcję czytelnego maszynowo sygnału sprzeciwu (tzw. opt-out) wobec automatycznego przetwarzania wizerunku przez algorytmy sztucznej inteligencji. Oznacza brak zgody na wykorzystywanie wizerunku do trenowania modeli AI, tworzenia zbiorów danych (scraping), systemów rozpoznawania twarzy (analizy biometrycznej) oraz generowania treści syntetycznych (np. deepfake). Dla systemów wizyjnych znak ten stanowi dyrektywę nakazującą pominięcie lub anonimizację (zamazanie) oznaczonej osoby.
+## Ochrona przed (AI) przetwarzaniem przez sztuczną inteligencję (AI Opt-Out)
+Symbol TIL pełni funkcję czytelnego maszynowo sygnału sprzeciwu (tzw. opt-out) wobec automatycznego przetwarzania wizerunku przez algorytmy sztucznej inteligencji. Oznacza brak zgody na wykorzystywanie wizerunku do trenowania modeli AI, tworzenia zbiorów danych (scraping), systemów rozpoznawania twarzy (analizy biometrycznej) oraz generowania treści syntetycznych (np. deepfake). Dla systemów wizyjnych znak ten stanowi dyrektywę nakazującą pominięcie lub anonimizację (zamazanie) oznaczonej osoby. 
 
 ![no photo pls symbolTIL](./TiLm.png)
 (Prosty i szybki przekaz: „no photo, please”)
