@@ -12,7 +12,7 @@ Znak chroniony jest licencją (CC BY-NC 4.0)
 
 Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, realnie budując świadomość prawną.
 
-![Oficjalny symbol TIL](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
+![no photo pls tutela imago legalis](./TiL.png)
 Prezentowany powyżej symbol TIL ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
 Znak chroniony jest licencją (CC BY-NC 4.0) 
 
@@ -63,9 +63,9 @@ english version
 
 Tutela Imaginis Legalis (TIL) is a universal symbol communicating a clear objection to the recording and dissemination of one's image without consent. Although the right to the protection of one's own image is a fundamental right safeguarded by law (including the Civil Code, copyright law, and the GDPR), it is frequently ignored in everyday digital life. The TIL symbol gives this right a visible form—it serves as a clear declaration of intent, acts as a reminder of the obligation to respect privacy, and fulfills an educational function by raising legal awareness in both public spaces and online.
 
-![no photo pls tutela imago legalis](./TiL.png)
 
 
+![Oficjalny symbol TIL](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
 
 The symbol is protected under a Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
 Participation in the initiative requires mutual respect. Anyone may join the TiL initiative and follow its principles, which emphasize dialogue and education as forms of legal prevention.
