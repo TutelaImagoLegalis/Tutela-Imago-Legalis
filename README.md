@@ -1,15 +1,15 @@
 
  
-# Prawna ochrona wizerunku. 
+# TIL Prawna ochrona wizerunku 
 
-Tutela Imaginis Legalis (TIL) to uniwersalny znak komunikujący wyraźny sprzeciw wobec utrwalania i rozpowszechniania wizerunku bez zgody.
+TIL - Tutela Imago Legalis. To symbol komunikujący wyraźny sprzeciw wobec utrwalania i rozpowszechniania wizerunku bez zgody. To prosty i czytelny znak, dzięki któremu możesz jasno wyznaczyć granice swojej prywatności w przestrzeni publicznej i w internecie.
 
 
 ![no photo pls tutela imaginis legalis](./TiLm.png)
-(prosty i szybki przekaz)
+(prosty i szybki przekaz no photo please)
 Znak chroniony jest licencją (CC BY-NC 4.0)
 
-Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności często bywa ignorowane. Symbol TIL nadaje temu prawu widoczną formę – stanowi czytelne oświadczenie woli, przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, budując świadomość prawną w przestrzeni publicznej oraz w sieci.
+Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. Symbol TIL nadaje temu prawu widoczną formę – stanowi czytelne oświadczenie woli, przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, budując świadomość prawną w przestrzeni publicznej oraz w sieci.
 
 
 ![Oficjalny symbol Tutela Imago Legalis](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
@@ -22,14 +22,14 @@ Znak chroniony jest licencją (CC BY-NC 4.0)
 Pobierz wydrukuj używaj.
 
 Symbole są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
+Licencja pozwala zapobiec komercializacji.
 
 ## 2. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
 Autorem projektu graficznego symboli jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
+Algorytm: `SHA-256`
+Skrót danych autora: `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1`
 
-* **Algorytm:** `SHA-256`
-* **Skrót danych autora:** `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1`
-
-*Uwaga prawna: Powyższy skrót SHA-256 stanowi niepodważalny dowód autorstwa (proof-of-existence / proof-of-authorship). Autor zachowuje pełnię praw osobistych i majątkowych (w zakresie komercyjnym) i może w dowolnym momencie ujawnić dane źródłowe odpowiadające powyższemu skrótowi w celu weryfikacji przed organami prawnymi lub podmiotami trzecimi.*
+*Uwaga prawna: Powyższy skrót SHA-256 stanowi niepodważalny dowód autorstwa (proof-of-existence / proof-of-authorship). Autor  może w dowolnym momencie ujawnić dane źródłowe odpowiadające powyższemu skrótowi w celu weryfikacji przed organami prawnymi lub podmiotami trzecimi.*
 
 Pełny tekst licencji: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org)
 
