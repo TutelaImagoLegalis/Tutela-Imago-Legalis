@@ -3,7 +3,7 @@
 (pl. prawna ochrona wizerunku) 
 
 
-![no photo pls tutela imaginis legalis](./TiL.png)
+![no photo pls tutela imaginis legalis](./TiLm.png)
 
 
 ## 1. Definicja systemu i znaczenie symbolu
@@ -65,6 +65,9 @@ Terms and Conditions:
 The Tutela Imaginis Legalis initiative (hereinafter referred to as TIL) is an original, voluntary standard for expressing objection to the publication of one's image.
 Its main goal is education. The protection of image rights is guaranteed by Polish and international law, in particular Articles 23 and 24 of the Civil Code, Article 81 of the Act on Copyright and Related Rights, and personal data protection regulations (GDPR).
 The sign presented above is the official symbol of the Tutela Imaginis Legalis project and is intended to serve as an unambiguous, public declaration of intent regarding the lack of consent to capture and disseminate the image of the person using it.
+
+![no photo pls tutela imago legalis](./TiL.png)
+
 The symbol is protected under a (CC BY-NC 4.0) license.
 Using the initiative requires respecting the rules set out in the TIL terms and conditions. Anyone can join the initiative and benefit from its protection on equal, voluntary terms.
 Reminder of legal consequences and inability to plead ignorance
