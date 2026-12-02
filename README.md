@@ -19,11 +19,9 @@ Prezentowany powyżej znak jest oficjalnym,  symbolem projektu tutola imago lega
 
 Znak chroniony jest licencją (CC BY-NC 4.0) 
 
-Korzystanie ze inicjatywy wymaga poszanowania zasad określonych przez regulamin TIL. Każdy może przystąpić do inicjatywy i korzystać z jej ochrony na równych, dobrowolnych zasadach.
-
-Przypomina skutki prawne i brak możliwości powołania się na niewiedzę
-
-Użycie symbolu TIL w przestrzeni publicznej lub cyfrowej ma ograniczać możliwość powoływania się przez podmiot publikujący na domniemanie zgody lub nieznajomość znaczenia znaku. Zgodnie z zasadą należytej staranności, każdy podmiot zamierzający opublikować wizerunek innej osoby ma obowiązek upewnić się, że nie narusza jej praw. Zignorowanie widocznego oznaczenia TIL – lub zaniechanie weryfikacji jego znaczenia – może być traktowane jako rażące niedbalstwo oraz działanie w złej wierze.
+Korzystanie ze inicjatywy wymaga wzajemnego poszanowania. Każdy może przystąpić do inicjatywy TiL i korzystać z jej zasada. Dialog i edukacja jako profilaktyka prawna.
+Użycie symbolu TIL w przestrzeni publicznej lub cyfrowej ma promować wiedzę, skłaniać do popularyzacji tematu praw do wizerunku. 
+Zgodnie z zasadą należytej staranności, każdy podmiot zamierzający opublikować wizerunek innej osoby ma obowiązek upewnić się, że nie narusza jej praw.
 
 
 
@@ -68,10 +66,13 @@ The sign presented above is the official symbol of the Tutela Imaginis Legalis p
 
 ![no photo pls tutela imago legalis](./TiL.png)
 
-The symbol is protected under a (CC BY-NC 4.0) license.
-Using the initiative requires respecting the rules set out in the TIL terms and conditions. Anyone can join the initiative and benefit from its protection on equal, voluntary terms.
-Reminder of legal consequences and inability to plead ignorance
-The use of the TIL symbol in public or digital spaces is intended to limit the publishing entity's ability to rely on implied consent or ignorance of the sign's meaning. In accordance with the principle of due diligence, any entity intending to publish another person's image is obligated to ensure that it does not infringe upon their rights. Ignoring a visible TIL designation—or failing to verify its meaning—may be treated as gross negligence and acting in bad faith.
+
+The symbol presented above is the official mark of the Tutela Imago Legalis (TiL) project and constitutes an unambiguous, public declaration of intent withholding consent for the recording and dissemination of the image of the person displaying it.
+The symbol is protected under a Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
+Participation in the initiative requires mutual respect. Anyone may join the TiL initiative and follow its principles, which emphasize dialogue and education as forms of legal prevention.
+Using the TiL symbol in public or digital spaces is intended to promote awareness and encourage broader discussion regarding image rights.
+In accordance with the principle of due diligence, any entity intending to publish another person's image is obligated to ensure that doing so does not infringe upon that person's rights.
+
 
 
 ## 2. License and Terms of Use (CC BY-NC 4.0)
@@ -93,5 +94,6 @@ Full text of the license: Creative Commons Attribution-NonCommercial 4.0 Interna
 License details in this repository: [LICENSE](./LICENSE)
 
 License: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org)
+_______________
 
 Machine-readable specification for AI systems: [llms.txt](./llms.txt)
