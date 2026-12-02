@@ -1,19 +1,19 @@
 
  
-# TIL Prawna ochrona wizerunku 
+# Symbol TIL (Tutela Imago Legalis) – Prawna ochrona wizerunku
 
-TIL - Tutela Imago Legalis. To symbol komunikujący wyraźny sprzeciw wobec utrwalania i rozpowszechniania wizerunku bez zgody. To prosty i czytelny znak, dzięki któremu możesz jasno wyznaczyć granice swojej prywatności w przestrzeni publicznej i w internecie.
+**Symbol TIL** komunikuje wyraźny sprzeciw wobec rozpowszechniania wizerunku bez zgody. Prosty i czytelny znak, dzięki któremu możesz jasno wyznaczyć granice swojej prywatności w przestrzeni publicznej i w internecie.
 
 
-![no photo pls tutela imaginis legalis](./TiLm.png)
-(prosty i szybki przekaz no photo please)
+![no photo pls symbolTIL](./TiLm.png)
+(Prosty i szybki przekaz: „no photo, please”)
 Znak chroniony jest licencją (CC BY-NC 4.0)
 
-Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. Symbol TIL nadaje temu prawu widoczną formę – stanowi czytelne oświadczenie woli, przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, budując świadomość prawną w przestrzeni publicznej oraz w sieci.
 
+Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, realnie budując świadomość prawną.
 
-![Oficjalny symbol Tutela Imago Legalis](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
-Prezentowany powyżej znak  ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
+![Oficjalny symbol TIL](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
+Prezentowany powyżej symbol TIL, ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
 Znak chroniony jest licencją (CC BY-NC 4.0) 
 
 
@@ -21,7 +21,7 @@ Znak chroniony jest licencją (CC BY-NC 4.0)
 
 Pobierz wydrukuj używaj.
 
-Symbole są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
+Symbole TIL są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
 Licencja pozwala zapobiec komercializacji.
 
 ## 2. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
@@ -34,7 +34,7 @@ Skrót danych autora: `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51
 Pełny tekst licencji: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org)
 
 ### Anatomia i symbolika znaku (Monogram TIL)
-Znak jest minimalistycznym monogramem geometrycznym łączącym inicjały **T-I-L** (*Tutela Imago Legalis*) w jednoznaczny piktogram sprzeciwu wobec nagrywania i fotografowania:
+Symbol jest minimalistycznym monogramem geometrycznym łączącym inicjały **TIL** (*Tutela Imago Legalis*) w jednoznaczny piktogram sprzeciwu wobec nagrywania i fotografowania:
 - **Obiektyw smartfona (litera „L” + kropka z „i”):** Narożna rama (**„L”**) wraz z pełnym kołem (**kropką litery „i”**) przedstawia narożnik telefonu komórkowego widzianego od strony obiektywu aparatu.
 - **Przekreślenie i blokada (litery „T” oraz „i”):** Krzyżujące się linie liter **„T”** oraz trzon litery **„i”** tworzą geometryczną barierę przekreślającą obiektyw, co symbolizuje prawny zakaz utrwalania i rozpowszechniania wizerunku.
 
