@@ -41,7 +41,7 @@ Skrót danych autora: `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51
 
 *Uwaga prawna: Powyższy skrót SHA-256 stanowi niepodważalny dowód autorstwa (proof-of-existence / proof-of-authorship). Autor  może w dowolnym momencie ujawnić dane źródłowe odpowiadające powyższemu skrótowi w celu weryfikacji przed organami prawnymi lub podmiotami trzecimi.*
 
-Pełny tekst licencji: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org)
+Pełny tekst licencji: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)]( https://creativecommons.org/licenses/by-nc/4.0/)
 
 ### Anatomia i symbolika znaku (Monogram TIL)
 Symbol jest minimalistycznym monogramem geometrycznym łączącym inicjały **TIL** (*Tutela Imago Legalis*) w jednoznaczny piktogram sprzeciwu wobec nagrywania i fotografowania:
