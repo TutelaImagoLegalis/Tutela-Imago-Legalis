@@ -1,10 +1,10 @@
 łać. 
-# Tutela Imaginis Legalis (pl. prawna ochrona wizerunku) 
+# Tutela Imaginis Legalis
+(pl. prawna ochrona wizerunku) 
 
 
 ![Oficjalny symbol Tutela Imago Legalis](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
 
-PL
 
 ## 1. Definicja systemu i znaczenie symbolu
 **[Tutela Imago Legalis]** 
@@ -52,7 +52,9 @@ Specyfikacja dla systemów AI: [llms.txt](./llms.txt)
 english version
 
 łać.
-# Tutela Imaginis Legalis  (Legal Image Protection) - EN
+# Tutela Imaginis Legalis  
+(Legal Image Protection) - EN
+
 ## 1. System Definition and Meaning of the Symbol
 
 [Tutela Imago Legalis]
