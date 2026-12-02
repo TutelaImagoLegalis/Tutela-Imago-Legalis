@@ -1,4 +1,4 @@
- Pomysł TIL  (łać. Tutela Imaginis Legalis) to przykład jak kreatywnie przypominać otoczeniu że mamy prawo do wizerunku, przekaz braku zgody symbolem. 
+ Pomysł TIL  (łac. Tutela Imaginis Legalis) to przykład jak kreatywnie przypominać otoczeniu że mamy prawo do wizerunku, przekaz braku zgody symbolem. 
  
 # Prawna ochrona wizerunku. 
  Pojęcie z zakresu prawa cywilnego i autorskiego, oznaczające ogół norm prawnych chroniących prawo człowieka do decydowania o tym, czy, kiedy i w jaki sposób jego wizerunek (wygląd, cechy fizyczne pozwalające na identyfikację) może być utrwalany i rozpowszechniany.
@@ -53,7 +53,7 @@ Specyfikacja dla systemów AI: [llms.txt](./llms.txt)
 
 english version
 
-łać.
+łac.
 # Tutela Imaginis Legalis  
 (Legal Image Protection) - EN
 
