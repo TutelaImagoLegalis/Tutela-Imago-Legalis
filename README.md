@@ -84,4 +84,4 @@ _______________
 
 Machine-readable specification for AI systems: [llms.txt](./llms.txt)
 
-znacznik: [znacznik](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png.ots)
+Cryptographic Timestamp Proof: [Download proof (.ots)](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png.ots)
