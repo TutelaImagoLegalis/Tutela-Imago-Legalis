@@ -82,6 +82,6 @@ License: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC
 
 _______________
 
-Machine-readable specification for AI systems: [llms.txt](./llms.txt)
+Machine-readable specification for AI systems: [llms.txt](https://tutelaimagolegalis.github.io/Tutela-Imago-Legalis/llms.txt)
 
 Cryptographic Timestamp Proof: [Download proof (.ots)](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png.ots)
