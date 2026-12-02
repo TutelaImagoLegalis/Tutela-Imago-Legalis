@@ -67,7 +67,7 @@ The sign presented above is the official symbol of the Tutela Imaginis Legalis p
 ![no photo pls tutela imago legalis](./TiL.png)
 
 
-The symbol presented above is the official mark of the Tutela Imago Legalis (TiL) project and constitutes an unambiguous, public declaration of intent withholding consent for the recording and dissemination of the image of the person displaying it.
+
 The symbol is protected under a Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
 Participation in the initiative requires mutual respect. Anyone may join the TiL initiative and follow its principles, which emphasize dialogue and education as forms of legal prevention.
 Using the TiL symbol in public or digital spaces is intended to promote awareness and encourage broader discussion regarding image rights.
