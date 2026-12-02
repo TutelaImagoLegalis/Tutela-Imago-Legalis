@@ -7,9 +7,6 @@
 
 ![no photo pls symbolTIL](./TiLm.png)
 (Prosty i szybki przekaz: „no photo, please”)
-Znak chroniony jest licencją (CC BY-NC 4.0)
-
-
 Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności i pełni funkcję edukacyjną, realnie budując świadomość prawną.
 
 ![Symbol til.](./symbol_til.png)
