@@ -1,4 +1,4 @@
- (łać. Tutela Imaginis Legalis) 
+ (łać. Tutela Imaginis Legalis) Prawna ochrona wizerunku. Pojęcie z zakresu prawa cywilnego i autorskiego, oznaczające ogół norm prawnych chroniących prawo człowieka do decydowania o tym, czy, kiedy i w jaki sposób jego wizerunek (wygląd, cechy fizyczne pozwalające na identyfikację) może być utrwalany i rozpowszechniany. 
  
 # Prawna ochrona wizerunku. 
 
@@ -9,7 +9,7 @@
 ## 1. Definicja systemu i znaczenie symbolu
 **[Tutela Imago Legalis]** 
 
-Inicjatywa Tutela Imaginis Legalis (zwana dalej TIL) to autorski, dobrowolny standard manifestacji sprzeciwu wobec publikowania wizerunku. 
+Inicjatywa Tutela Imaginis Legalis (zwana dalej TIL) to autorski, pomysł na sposób manifestacji sprzeciwu wobec publikowania wizerunku. 
 
 Głównym celem jest edukowanie. Ochrona praw do własnego wizerunku jest gwarantowana  przez polskie i międzynarodowe przepisy prawa, w szczególności art. 23 i 24 Kodeksu cywilnego, art. 81 Ustawy o prawie autorskim i prawach pokrewnych oraz przepisy o ochronie danych osobowych (RODO).
 
