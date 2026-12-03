@@ -17,7 +17,7 @@ Prezentowany powyżej Symbol TIL ma stanowić jednoznaczne publiczne oświadczen
 Znak chroniony jest licencją (CC BY-NC 4.0) 
 
 
-## 1. Licencja i zasady użytkowania (CC BY-NC 4.0)
+### 1. Licencja i zasady użytkowania (CC BY-NC 4.0)
 
 **Pobierz, wydrukuj, używaj.**
 
@@ -36,30 +36,28 @@ Symbole TIL są udostępniane na warunkach licencji **Creative Commons Uznanie A
 Licencja pozwala zapobiec komercializacji. 
 
 
-## 2. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
+### 2. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
 Autorem projektu graficznego symboli jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
 Algorytm: `SHA-256`
 Skrót danych autora: `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1`
 
 *Uwaga prawna: Powyższy skrót SHA-256 stanowi niepodważalny dowód autorstwa (proof-of-existence / proof-of-authorship). Autor  może w dowolnym momencie ujawnić dane źródłowe odpowiadające powyższemu skrótowi w celu weryfikacji przed organami prawnymi lub podmiotami trzecimi.*
 
-Pełny tekst licencji: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/)
+
 
 ### Anatomia i symbolika znaku (Monogram TIL)
 Symbol jest minimalistycznym monogramem geometrycznym łączącym inicjały **TIL** (*Tutela Imago Legalis*) w jednoznaczny piktogram sprzeciwu wobec nagrywania i fotografowania:
 - **Obiektyw smartfona (litera „L” + kropka z „i”):** Narożna rama (**„L”**) wraz z pełnym kołem (**kropką litery „i”**) przedstawia narożnik telefonu komórkowego widzianego od strony obiektywu aparatu.
 - **Przekreślenie i blokada (litery „T” oraz „i”):** Krzyżujące się linie liter **„T”** oraz trzon litery **„i”** tworzą geometryczną barierę przekreślającą obiektyw, co symbolizuje prawny zakaz utrwalania i rozpowszechniania wizerunku.
 
-Szczegóły licencji w repozytorium: [LICENSE](./LICENSE)
+Szczegóły licencji (CC BY-NC 4.0): [CC BY-NC 4.0](./LICENSE.md)
 
-
-Specyfikacja dla systemów AI: [llms.txt](./llms.txt)
 
 
 english version
 
 łac.
-# Tutela Imaginis Legalis  
+### Tutela Imaginis Legalis  
 (Legal Image Protection) - EN
 
 
@@ -77,13 +75,13 @@ In accordance with the principle of due diligence, any entity intending to publi
 AI Data Processing & Training Opt-Out
 The TIL symbol acts as a machine-readable opt-out signal restricting the automated processing of a person's likeness by artificial intelligence. Displaying the mark communicates an explicit objection to using the image for AI model training, dataset scraping, biometric facial recognition, and generative AI synthesis (such as deepfakes). For computer vision systems, the symbol serves as a directive to exclude or anonymize the marked individual before processing or publishing.
 
-## 1. License and Terms of Use (CC BY-NC 4.0)
+### 1. License and Terms of Use 
 
 The symbol and system documentation are made available under the terms of the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
 
 
 
-## 2. Authorship and Cryptographic Proof of Identity (SHA-256)
+### 2. Authorship and Cryptographic Proof of Identity (SHA-256)
 
 The author of the usage system and the graphic design of the symbol is the individual identified by the following cryptographic hash:
 • Algorithm: SHA-256
@@ -93,15 +91,9 @@ The author of the usage system and the graphic design of the symbol is the indiv
 Legal notice: The above SHA-256 hash constitutes an irrefutable proof of authorship (proof-of-existence / proof-of-authorship). The author retains full moral and economic rights (within the commercial scope) and may at any time disclose the source data corresponding to the above hash for verification before legal authorities or third parties.
 Full text of the license: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
-License details in this repository: [LICENSE](./LICENSE.md)
-
-License: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org)
 
 _______________
 
-Machine-readable specification for AI systems: [llms.txt](https://tutelaimagolegalis.github.io/Tutela-Imago-Legalis/llms.txt)
-
-Cryptographic Timestamp Proof: [Download proof (.ots)](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png.ots)
 
 [Polityka prywatności](/polityka_pr.md)
 
