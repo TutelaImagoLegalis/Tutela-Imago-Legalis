@@ -52,8 +52,6 @@ Symbol jest minimalistycznym monogramem geometrycznym łączącym inicjały **TI
 
 Szczegóły licencji w repozytorium: [LICENSE](./LICENSE)
 
-<a href="(https://creativecommons.org/licenses/by-nc/4.0/)" target="_blank" rel="noopener noreferrer">Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)</a>
-
 
 Specyfikacja dla systemów AI: [llms.txt](./llms.txt)
 
@@ -95,7 +93,7 @@ The author of the usage system and the graphic design of the symbol is the indiv
 Legal notice: The above SHA-256 hash constitutes an irrefutable proof of authorship (proof-of-existence / proof-of-authorship). The author retains full moral and economic rights (within the commercial scope) and may at any time disclose the source data corresponding to the above hash for verification before legal authorities or third parties.
 Full text of the license: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
-License details in this repository: [LICENSE](./LICENSE)
+License details in this repository: [LICENSE](./LICENSE.md)
 
 License: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org)
 
