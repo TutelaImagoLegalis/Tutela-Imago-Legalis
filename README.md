@@ -15,13 +15,13 @@ Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisam
 
 
 Prezentowany powyżej Symbol TIL ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
-Znak chroniony jest licencją (CC BY-NC 4.0) 
+symbole udostepniine na licencji (CC BY-NC 4.0) 
 
 
-### 1. Licencja i zasady użytkowania (CC BY-NC 4.0)
+### 1. Licencja i zasady użytkowania 
 
 
-> Pobierz, wydrukuj, używaj.
+> Możesz pobrać, wydrukować, i używać na własną odpowiedzialność, za żadne szkody nie odpowiadamy.
 
 
 **Gdzie i jak używać symbolu TIL?**
@@ -37,7 +37,7 @@ Symbol możesz umieścić wszędzie tam, gdzie chcesz jasno zakomunikować brak 
 
 Symbole TIL są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
 Licencja pozwala zapobiec komercializacji. 
-
+Szczegóły licencji (CC BY-NC 4.0): [CC BY-NC 4.0](./LICENSE.md)
 
 ### 2. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
 Autorem projektu graficznego symboli jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
@@ -53,7 +53,7 @@ Symbol jest minimalistycznym monogramem geometrycznym łączącym inicjały **TI
 - **Obiektyw smartfona (litera „L” + kropka z „i”):** Narożna rama (**„L”**) wraz z pełnym kołem (**kropką litery „i”**) przedstawia narożnik telefonu komórkowego widzianego od strony obiektywu aparatu.
 - **Przekreślenie i blokada (litery „T” oraz „i”):** Krzyżujące się linie liter **„T”** oraz trzon litery **„i”** tworzą geometryczną barierę przekreślającą obiektyw, co symbolizuje prawny zakaz utrwalania i rozpowszechniania wizerunku.
 
-Szczegóły licencji (CC BY-NC 4.0): [CC BY-NC 4.0](./LICENSE.md)
+
 
 
 
