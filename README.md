@@ -23,7 +23,7 @@ symbole udostepniine na licencji (CC BY-NC 4.0)
 ### 1. Licencja i zasady użytkowania 
 
 
-> Możesz pobrać, wydrukować, i używać na własną odpowiedzialność, za żadne szkody nie odpowiadamy.
+> Możesz pobrać z [**Galerii**](/GALLERY.md), wydrukować, i używać na własną odpowiedzialność, za żadne szkody nie odpowiadamy.
 
 
 **Gdzie i jak używać symbolu TIL?**
