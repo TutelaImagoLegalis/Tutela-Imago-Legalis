@@ -1,6 +1,6 @@
 > powrót do strony głównej, [Symbol TIL](README.md)
 
- |a| a| a|
 
+![TIL zielono czarny](/tilzielony.png)
 
 > powrót do strony głównej, [Symbol TIL](README.md)
