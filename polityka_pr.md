@@ -3,7 +3,7 @@
 
 #### 1. Kontakt
 Administratorem strony oraz danych przekazywanych w korespondencji jest właściciel serwisu. 
-W sprawach związanych z prywatnością i obsługą wiadomości można skontaktować się pod adresem e-mail: [tint-smith-bubble@duck.com].
+W sprawach związanych z prywatnością i obsługą wiadomości można skontaktować się pod adresem [Administrator](mailto:tint-smith-bubble@duck.com).
 
 #### 2. Jakie dane są przetwarzane i po co?
 • Wiadomości e-mail: Jeśli wyślesz wiadomość za pomocą linku kontaktowego na stronie, Twój adres e-mail oraz treść wiadomości są przetwarzane wyłącznie w celu udzielenia odpowiedzi i prowadzenia korespondencji (art. 6 ust. 1 lit. f RODO). Dane są przechowywane przez czas potrzebny na obsługę zapytania.
