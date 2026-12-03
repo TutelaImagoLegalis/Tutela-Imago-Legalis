@@ -12,8 +12,7 @@ Symbol TIL pełni funkcję czytelnego maszynowo sygnału sprzeciwu (tzw. opt-out
 
 ![Symbol til.](./symbol_til.png)
 
-![no photo pls symbolTIL](./TiLm.png)
-(Prosty i szybki przekaz: „no photo, please”)
+
 
 Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności, edukuje i realnie buduje świadomość prawną. 
 
