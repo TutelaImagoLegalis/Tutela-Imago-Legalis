@@ -23,7 +23,7 @@ Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisam
 ![Symbol til.](./tilczerwonyc.png)
 
 Prezentowany powyżej Symbol TIL ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
-symbole udostepniine na licencji (CC BY-NC 4.0) 
+symbole udostepnione na licencji (CC BY-NC 4.0) 
 
 ![no photo pls symbolTIL](./TiLm.png)©
 (Prosty i szybki przekaz: „no photo, please”)
@@ -46,9 +46,7 @@ Symbol możesz umieścić wszędzie tam, gdzie chcesz jasno zakomunikować brak 
 
 ![Symbol til.](./symbol_til.png)
 
-Symbole TIL są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** 
-Licencja pozwala zapobiec komercializacji. 
-Szczegóły licencji (CC BY-NC 4.0): [CC BY-NC 4.0](./LICENSE.md)
+Symbole TIL są udostępniane na warunkach licencji **Creative Commons Uznanie Autorstwa – Użycie Niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)** Licencja pozwala zapobiec komercializacji. Szczegóły licencji : [CC BY-NC 4.0](./LICENSE.md)
 
 ### 2. Autorstwo i kryptograficzny dowód tożsamości (SHA-256)
 Autorem projektu graficznego symboli jest osoba identyfikowana przez następujący skrót kryptograficzny (hash) 
@@ -60,15 +58,16 @@ Skrót danych autora: `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51
 
 
 ### Anatomia i symbolika znaku (Monogram TIL)
-Symbol jest minimalistycznym monogramem geometrycznym łączącym inicjały **TIL** (*Tutela Imago Legalis*) w jednoznaczny piktogram sprzeciwu wobec nagrywania i fotografowania:
-- **Obiektyw smartfona (litera „L” + kropka z „i”):** Narożna rama (**„L”**) wraz z pełnym kołem (**kropką litery „i”**) przedstawia narożnik telefonu komórkowego widzianego od strony obiektywu aparatu.
+Symbol jest minimalistycznym monogramem geometrycznym łączącym inicjały **TIL** (*Tutela Imago Legalis*) w jednoznaczny piktogram sprzeciwu wobec nagrywania, fotografowania, przetwarzania i publikowania:
+
+- **Obiektyw smartfona (litera „L” + kropka z „i”):** Narożna rama (**„L”**) obiektyw (**kropką litery „i”**) przedstawia narożnik telefonu komórkowego widzianego od strony obiektywu aparatu.
 - **Przekreślenie i blokada (litery „T” oraz „i”):** Krzyżujące się linie liter **„T”** oraz trzon litery **„i”** tworzą geometryczną barierę przekreślającą obiektyw, co symbolizuje prawny zakaz utrwalania i rozpowszechniania wizerunku.
 
 
 
 
 
-english version
+english version (w budowie)
 
 łac.
 ### Tutela Imaginis Legalis  
