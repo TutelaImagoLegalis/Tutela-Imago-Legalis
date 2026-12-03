@@ -12,6 +12,6 @@
 
 ![TIL](./tilniebc.png)
 
-![TIL](./TiL.png)
+![TIL](./tilniebieski.png)
 
 > powrót do strony głównej, [Symbol TIL](README.md)
