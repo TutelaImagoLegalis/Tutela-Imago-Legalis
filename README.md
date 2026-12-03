@@ -4,7 +4,7 @@
 
 **Symbol Ochrony Wizerunku TIL** komunikuje wyraźny sprzeciw wobec rozpowszechniania i przetwarzania wizerunku bez zgody. To prosty i czytelny znak, dzięki któremu możesz jasno wyznaczyć granice swojej prywatności w przestrzeni publicznej i w internecie. 
 
-[Galeria](/GALLERY.md)
+**[Galeria](/GALLERY.md)**
 
 ![Symbol til.](./symbol_til.png)
 ## Ochrona przed (AI) przetwarzaniem przez sztuczną inteligencję (AI Opt-Out)
