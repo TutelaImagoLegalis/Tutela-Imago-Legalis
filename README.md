@@ -20,7 +20,9 @@ Znak chroniony jest licencją (CC BY-NC 4.0)
 
 ### 1. Licencja i zasady użytkowania (CC BY-NC 4.0)
 
-**Pobierz, wydrukuj, używaj.**
+> [!TIP]
+> Pobierz, wydrukuj, używaj.
+
 
 **Gdzie i jak używać symbolu TIL?**
 
