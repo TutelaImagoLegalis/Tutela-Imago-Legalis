@@ -1,4 +1,6 @@
 
+powrót do strony centralnej - [Symbol TIL](/README.md)
+
 ### Informacja o prywatności
 
 #### 1. Kontakt
@@ -14,3 +16,6 @@ Strona nie używa plików cookies do śledzenia użytkowników, analityki ani ce
 
 #### 4. Twoje prawa
 Podanie danych w wiadomości e-mail jest dobrowolne. Masz prawo żądać dostępu do swoich danych, ich sprostowania, usunięcia lub ograniczenia przetwarzania – wystarczy napisać na podany wyżej adres e-mail. Przysługuje Ci także prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (UODO).
+
+
+powrót do strony centralnej - [Symbol TIL](/README.md)
