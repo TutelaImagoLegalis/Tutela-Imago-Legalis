@@ -75,7 +75,7 @@ Tutela Imaginis Legalis (TIL) is a universal symbol communicating a clear object
 
 
 
-![Oficjalny symbol TIL](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)
+![Oficjalny symbol TIL](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)©
 
 The symbol is protected under a Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
 Participation in the initiative requires mutual respect. Anyone may join the TiL initiative and follow its principles, which emphasize dialogue and education as forms of legal prevention.
