@@ -20,7 +20,7 @@ Znak chroniony jest licencją (CC BY-NC 4.0)
 
 ### 1. Licencja i zasady użytkowania (CC BY-NC 4.0)
 
-> [!TIP]
+
 > Pobierz, wydrukuj, używaj.
 
 
