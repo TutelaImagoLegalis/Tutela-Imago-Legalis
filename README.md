@@ -12,7 +12,7 @@
 Symbol TIL pełni funkcję czytelnego maszynowo sygnału sprzeciwu (tzw. opt-out) wobec automatycznego przetwarzania wizerunku przez algorytmy sztucznej inteligencji. Oznacza brak zgody na wykorzystywanie wizerunku do trenowania modeli AI, tworzenia zbiorów danych (scraping), systemów rozpoznawania twarzy (analizy biometrycznej) oraz generowania treści syntetycznych (np. deepfake). Dla systemów wizyjnych znak ten stanowi dyrektywę nakazującą pominięcie lub anonimizację (zamazanie) oznaczonej osoby. 
 
 
-![Symbol til.](./tilczerwonyc.png)
+![Symbol til.](./tilniebc.png)
 
 
 Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisami (m.in. Kodeksem cywilnym, prawem autorskim oraz RODO), w cyfrowej codzienności bywa ignorowane. **Symbol TIL** stanowi czytelne oświadczenie woli. Przypomina o obowiązku poszanowania prywatności, edukuje i realnie buduje świadomość prawną. 
