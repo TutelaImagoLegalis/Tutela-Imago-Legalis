@@ -2,7 +2,7 @@
 
 
 
-      |![TIL](./symbol_til.png)  |![TIL zielono czarny](/tilzielony.png)|![no photo pls symbolTIL](./TiLm.png)|
+|![TIL](./symbol_til.png)|![TIL zielono czarny](/tilzielony.png)|![no photo pls symbolTIL](./TiLm.png)|
 
 ![TIL](./symbol_til.png) 
 ![no photo pls symbolTIL](./TiLm.png)
