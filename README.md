@@ -21,7 +21,7 @@ Choć prawo do ochrony własnego wizerunku jest fundamentem chronionym przepisam
 Prezentowany powyżej Symbol TIL ma stanowić jednoznaczne publiczne oświadczenie woli o braku zgody na rozpowszechnianie wizerunku osoby, która się nim posługuje. 
 symbole udostepniine na licencji (CC BY-NC 4.0) 
 
-![no photo pls symbolTIL](./TiLm.png)
+![no photo pls symbolTIL](./TiLm.png)©
 (Prosty i szybki przekaz: „no photo, please”)
 
 ### 1. Licencja i zasady użytkowania 
