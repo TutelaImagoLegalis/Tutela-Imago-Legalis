@@ -7,7 +7,11 @@
 [**Galeria**](/GALLERY.md)
 
 
+
+
 ![Symbol til.](./TIL3t.png)
+
+![TIL](./til100x100przezrokolor.png)
 
 
 ## Ochrona przed (AI) przetwarzaniem przez sztuczną inteligencję (AI Opt-Out)
@@ -107,6 +111,7 @@ Full text of the license: Creative Commons Attribution-NonCommercial 4.0 Interna
 
 _______________
 
+[**Galeria**](/GALLERY.md)
 
 [Polityka prywatności](/polityka_pr.md)
 
