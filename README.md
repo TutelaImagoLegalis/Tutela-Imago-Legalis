@@ -74,42 +74,17 @@ Skrót danych autora: `0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51
 
 
 
-english version (w budowie)
+english version (under cosntruction)
 
 łac.
 ### Tutela Imaginis Legalis  
 (Legal Image Protection) - EN
 
 
-Tutela Imaginis Legalis (TIL) is a universal symbol communicating a clear objection to the recording and dissemination of one's image without consent. Although the right to the protection of one's own image is a fundamental right safeguarded by law (including the Civil Code, copyright law, and the GDPR), it is frequently ignored in everyday digital life. The TIL symbol gives this right a visible form—it serves as a clear declaration of intent, acts as a reminder of the obligation to respect privacy, and fulfills an educational function by raising legal awareness in both public spaces and online.
-
 
 
 ![Oficjalny symbol TIL](./0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1.png)©
 
-The symbol is protected under a Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
-Participation in the initiative requires mutual respect. Anyone may join the TiL initiative and follow its principles, which emphasize dialogue and education as forms of legal prevention.
-Using the TiL symbol in public or digital spaces is intended to promote awareness and encourage broader discussion regarding image rights.
-In accordance with the principle of due diligence, any entity intending to publish another person's image is obligated to ensure that doing so does not infringe upon that person's rights.
-
-AI Data Processing & Training Opt-Out
-The TIL symbol acts as a machine-readable opt-out signal restricting the automated processing of a person's likeness by artificial intelligence. Displaying the mark communicates an explicit objection to using the image for AI model training, dataset scraping, biometric facial recognition, and generative AI synthesis (such as deepfakes). For computer vision systems, the symbol serves as a directive to exclude or anonymize the marked individual before processing or publishing.
-
-### 1. License and Terms of Use 
-
-The symbol and system documentation are made available under the terms of the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license.
-
-
-
-### 2. Authorship and Cryptographic Proof of Identity (SHA-256)
-
-The author of the usage system and the graphic design of the symbol is the individual identified by the following cryptographic hash:
-• Algorithm: SHA-256
-• Author data hash: 0139cb296f9897b7504c94248bd35e1fa82d2cb2c9a0e1be4e9923f51feeffd1
-
-
-Legal notice: The above SHA-256 hash constitutes an irrefutable proof of authorship (proof-of-existence / proof-of-authorship). The author retains full moral and economic rights (within the commercial scope) and may at any time disclose the source data corresponding to the above hash for verification before legal authorities or third parties.
-Full text of the license: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
 
 _______________
