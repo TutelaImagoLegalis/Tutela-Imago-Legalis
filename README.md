@@ -12,7 +12,7 @@
 ![Symbol til.](./TIL3t.png)
 
 >![TIL](./til100x100przezrokolor.png)
->*przeźroczyste tło*
+>*Rozmiar 50x50px przeźroczyste tło.*
 
 ## Ochrona przed (AI) przetwarzaniem przez sztuczną inteligencję (AI Opt-Out)
 Symbol TIL pełni funkcję czytelnego maszynowo sygnału sprzeciwu (tzw. opt-out) wobec automatycznego przetwarzania wizerunku przez algorytmy sztucznej inteligencji. Oznacza brak zgody na wykorzystywanie wizerunku do trenowania modeli AI, tworzenia zbiorów danych (scraping), systemów rozpoznawania twarzy (analizy biometrycznej) oraz generowania treści syntetycznych (np. deepfake). Dla systemów wizyjnych znak ten stanowi dyrektywę nakazującą pominięcie lub anonimizację (zamazanie) oznaczonej osoby. 
